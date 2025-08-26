@@ -11,6 +11,7 @@
 
 ```mermaid
 flowchart LR
-    A[Chord Parser] --> B[Backtracking]
-    B --> C[Result]
+    A[Chord Parser] --> B[Range]
+    B --> C[Backtracking]
+    C --> D[Result]
 ```
