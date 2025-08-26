@@ -2,7 +2,7 @@
 
 * [Development Journal](https://github.com/iamsiriil/sc_harmonizer01/wiki/Development-Journal)
 
-#### Harmonizer 01: Subsystems
+#### Harmonizer 01 - Subsystems
 
 * The parsing system
 * The range system
