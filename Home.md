@@ -4,6 +4,9 @@
 
 #### Harmonizer 01: Subsystems
 
+* The parsing system
 * The range system
 * The rule system
 * Backtracking
+
+[Parsing] -> [range] -> [backtrack]
