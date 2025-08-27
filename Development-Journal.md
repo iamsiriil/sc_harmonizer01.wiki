@@ -1,3 +1,7 @@
+### 2025-08-27
+* Noticed that when generating a progression comprised of six diminished chords, the voice leading was erratic. With the alto playing a Cb 3, at a certain stage, which falls bellow its assigned range. This has to be checked.
+
+---
 ### 2025-08-26
 
 * `logger = true` removed from the top of several source files.
