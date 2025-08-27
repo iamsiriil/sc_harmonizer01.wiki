@@ -1,5 +1,5 @@
 ### 2025-08-27
-* Noticed that when generating a progression comprised of six diminished chords, the voice leading was erratic. With the alto playing a Cb 3, at a certain stage, which falls bellow its assigned range. This has to be checked.
+* Noticed that when generating a progression comprised of six diminished chords, the voice leading was erratic. With the alto playing a Cb 3, at a certain stage, which falls bellow its assigned range. This has to be checked further.
 
 ---
 ### 2025-08-26
