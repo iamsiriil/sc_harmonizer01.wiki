@@ -9,9 +9,11 @@
 * The rule system
 * Backtracking
 
+<!--
 ```mermaid
 flowchart LR
     A[Chord Parser] --> B[Range]
     B --> C[Backtracking]
     C --> D[Result]
 ```
+-->
