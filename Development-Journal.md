@@ -1,6 +1,6 @@
 ### 2025-08-27
 * Noticed that when generating a progression comprised of six diminished chords, the voice leading was erratic. With the alto playing a Cb 3, at a certain stage, which falls bellow its assigned range. This has to be checked further.
-* Continued with the code review. A set of GitHub issues was created, covering aspects of the code that need correction.
+* Continued with the code review. A set of GitHub issues was created, covering aspects of the code that need correction. For more information check the [issues](https://github.com/iamsiriil/sc_harmonizer01/issues) section of sc_harmonizer01.
 ---
 ### 2025-08-26
 
