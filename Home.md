@@ -9,7 +9,7 @@
 * The rule system
 * Backtracking
 
-<!--
+<!---
 
 ```mermaid
 flowchart LR
@@ -18,4 +18,4 @@ flowchart LR
     C --> D[Result]
 ```
 
--->
+--->
