@@ -1,4 +1,4 @@
-#### News and updates
+``#### News and updates
 
 * [Development Journal](https://github.com/iamsiriil/sc_harmonizer01/wiki/Development-Journal)
 
