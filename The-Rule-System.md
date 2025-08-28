@@ -5,7 +5,7 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 The rule set, currently being implemented into code is:
 
 
-| Rule |	Implementation Flag |	Description | Enforcement |
+| Rule |	Enforcement Flag |	Description | Enforcement |
 |------|----------------------------|---------------|-------------|
 | Voice crossing |	`\enforceVoiceCrossProhibition`	 | Determines whether crossings between voices are allowed | Enforced in function `chordrules.scd/~checkVoiceSpacing ` |
 | Melodic intervals |	`\enforceMelodicIntervals`	 | Determines which melodic intervals are prohibited | Set in dictionary `dicts.scd/~data[\voice][\invalidIntervals]` and enforced in function `range.scd/~resolveMelodicIntervals` |
@@ -21,3 +21,5 @@ The rule set, currently being implemented into code is:
 | Root position |	`\enforceRootPosition`	         | In conjunction with chord position, specifies that root position should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
 | First inversion |	`\enforceFirstInversion`	 | In conjunction with chord position, specifies that first inversion should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
 | Second inversion |	`\enforceSecondInversion`        | In conjunction with chord position, specifies that second inversion should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
+
+The enforcement flags can be found in the dictionary `dicts.scd/~rules`.
