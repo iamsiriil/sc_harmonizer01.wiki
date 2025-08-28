@@ -2,6 +2,8 @@ Harmonizer 01 is a rule-based harmonizer for SuperCollider, built on classic har
 
 The primary source informing and shaping the rule system is Arnold Schöenberg’s [*Theory of Harmony*](https://archive.org/details/SchoenbergArnoldTheoryOfHarmony). This project is not intended to replicate every aspect discussed in the book exhaustively; rather, it draws from it as a solid reference and guide.
 
+<!-- For more detail see the Rule Implementation Guide-Lines -->
+
 The rule set, currently being implemented into code is:
 
 | **Scope** | **Enforcement Flag** | **Description** | **Implementation** |
