@@ -1,10 +1,10 @@
-#### News and updates
+### News and updates
 
 * [Development Journal](https://github.com/iamsiriil/sc_harmonizer01/wiki/Development-Journal)
 
-#### Harmonizer 01 - Subsystems
+### Subsystems
 
-* The parsing system
-* The range system
-* [The Rule System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
+* The Parsing Subsystem
+* The Range Subsystem
+* [The Rule Subsystem](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
 * Backtracking
