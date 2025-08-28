@@ -7,7 +7,7 @@ The rule set, currently being implemented into code is:
 
 | Rule |	Implementation Flag |	Description | Enforcement |
 |------|----------------------------|---------------|-------------|
-| Voice crossing |	`\enforceVoiceCrossProhibition`	 | Determines whether crossings between voices are allowed | Enforced in `chordrules.scd/~checkVoiceSpacing ` |
+| Voice crossing |	`\enforceVoiceCrossProhibition`	 | Determines whether crossings between voices are allowed | Enforced in function `chordrules.scd/~checkVoiceSpacing ` |
 | Melodic intervals |	`\enforceMelodicIntervals`	 | Determines which melodic intervals are prohibited | Set in dictionary `dicts.scd/~data[\voice][\invalidIntervals]` and enforced in function `range.scd/~resolveMelodicIntervals` |
 | Voice range |	        `\enforceVocalRange`	         | Determines the register range of each voice | Set in dictionary `dicts.scd/~data[\voice][\range]` and enforced in function `range.scd/~getChordVocalRange` | 
 | Common tones |	`\enforceCommonTones`	         | Determines whether common tones between chords should remain in the same voice | Enforced in function `range.scd/~resolveCommonTones` |
