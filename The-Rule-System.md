@@ -5,7 +5,7 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 The rule set, currently being implemented into code is:
 
 
-| Rule |	Implementation Flag |	Description | Enforced in |
+| Rule |	Implementation Flag |	Description | Enforcement |
 |------|----------------------------|---------------|-------------|
 | Voice crossing |	`\enforceVoiceCrossProhibition`	 | Determines whether crossings between voices are allowed | 
 | Melodic intervals |	`\enforceMelodicIntervals`	 | Determines which melodic intervals are prohibited | Set in dictionary `dicts.scd/~data[\voice][\invalidIntervals]` and enforced in function `range.scd/~resolveMelodicIntervals` |
