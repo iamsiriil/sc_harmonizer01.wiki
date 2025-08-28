@@ -10,7 +10,7 @@ The rule set, currently being implemented into code is:
 | Voice crossing |	`\enforceVoiceCrossProhibition`	 | Determines whether crossings between voices are allowed | 
 | Melodic intervals |	`\enforceMelodicIntervals`	 | Determines which melodic intervals are prohibited | Set in dictionary `dicts.scd/~data[\voice][\invalidIntervals]` and enforced in function `range.scd/~resolveMelodicIntervals` |
 | Voice range |	        `\enforceVocalRange`	         | Determines the register range of each voice | Set in dictionary `dicts.scd/~data[\voice][\range]` and enforced in function `range.scd/~getChordVocalRange` | 
-| Common tones |	`\enforceCommonTones`	         | Determines whether common tones between chords should remain in the same voice |
+| Common tones |	`\enforceCommonTones`	         | Determines whether common tones between chords should remain in the same voice | Enforced in function `range.scd/~resolveCommonTones` |
 | Parallel octaves |	`\enforceParallelOctaves`	 | Determines whether parallel octaves are allowed (does not account for hidden octaves) |
 | Parallel fifths |	`\enforceParallelFifths`	 | Determines whether parallel fifths are allowed (does not account for hidden fifths) |
 | Note duplication |	`\enforceNoteDuplicate`	         | Determines whether note duplication rules should be enforced |
