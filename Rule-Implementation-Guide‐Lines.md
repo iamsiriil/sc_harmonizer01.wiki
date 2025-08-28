@@ -1,21 +1,43 @@
 ## Voice crossing
 
+* Voice crossing should be avoided (p.40).
+
 ## Melodic intervals
+
+* Successive leaps of a fourth, or of a fourth followed by a fifth should be avoided in the bass (p.44).
+* Leaps larger than a fifth should be avoided, with the exception of leaps of an octave (p.45).
 
 ## Voice range
 The current vocal ranges being implemented are:
-* **Soprano**: From *C4* to *A5* (MIDI note range: 60-81)
-* **Alto**: From *G3* to *D5* (MIDI note range: 55-74)
-* **Tenor**: From *C3* to *G4* (MIDI note range: 48-67)
-* **Bass**: From *E2* to *C4* (MIDI note range: 40-60)
+The current vocal ranges being implemented are:
+
+* **Soprano**: C4 – A5 (MIDI 60–81)
+* **Alto**: G3 – D5 (MIDI 55–74)
+* **Tenor**: C3 – G4 (MIDI 48–67)
+* **Bass**: E2 – C4 (MIDI 40–60)
+
+<!-- Voice spacing -->
 
 ## Common tones
 
+* As a matter of principle, common tones should be maintained in the same voice (p.39).
+
 ## Parallel octaves
+
+## Hidden octaves
+
+* Hidden octaves are permissible if they occur between two middle voices, or between the top and bottom voice (p.62).
+* They work better if one voice moves by a leap of a fourth or fifth, and the other by step (p.62).
 
 ## Parallel fifths
 
+## Hidden fifths
+
+* Hidden fifths are permissible if they occur between two middle voices, or between the top and bottom voice (p.62).
+
 ## Note duplication
+
+* The first tone to be considered for doubling is the root, then the fifth, and finally the third (p.36, 59).
 
 ## Root duplication
 
@@ -28,5 +50,9 @@ The current vocal ranges being implemented are:
 ## Root position
 
 ## First inversion
+
+* The six chord should be avoided as an opening chord and never used as a closing chord (p.55).
+* It should be avoided in stereotyped structures, such as cadences (p.56).
+* Apart from these exceptions, it may be used unconditionally (p.56).
 
 ## Second inversion
