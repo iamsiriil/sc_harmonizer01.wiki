@@ -4,8 +4,8 @@
 
 ## Melodic intervals
 
-* Successive leaps of a fourth, or of a fourth followed by a fifth should be avoided in the bass (p.44).
-* Leaps larger than a fifth should be avoided, with the exception of leaps of an octave (p.45).
+* Successive leaps of a fourth, or of a fourth followed by a fifth, should be avoided in the bass (p.44).
+* Leaps larger than a fifth should be avoided, except for octave leaps (p.45).
 
 ## Voice range
 The current vocal ranges being implemented are:
