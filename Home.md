@@ -6,5 +6,5 @@
 
 * The parsing system
 * The range system
-* The rule system
+* [The Rule System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
 * Backtracking
