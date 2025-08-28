@@ -1,10 +1,16 @@
+### 2025-08-28
+* Two new wiki pages were created: *The Rule Subsystem* and *Rule Implementation Guidelines*. These document all rule scopes/parameters and provide bibliographic references on classical harmony drawn from Schöenberg’s *Theory of Harmony*.
+* The issue regarding score exports containing double-flat notes was solved. The final code was merged into the master branch.
+* The `harmonizeProg` function now performs thorough argument validation, though this seems to have slowed the program slightly. I need to verify whether the slowdown is due to the testing.
+
+---
 ### 2025-08-27
-* Noticed that when passing a progression comprised of six diminished chords, the voice leading was erratic. With the alto playing a *Cb3*, at a certain stage, which falls bellow its assigned range. This has to be checked further.
-* Continued with the code review. A set of GitHub issues was created, covering aspects of the code that need correction. For more information check the [issues](https://github.com/iamsiriil/sc_harmonizer01/issues) section of `sc_harmonizer01`.
+* Noticed that when passing a progression comprising six diminished chords, the voice leading became erratic, with the alto producing a *Cb3* at one point—below its assigned range. This needs further investigation.
+* Continued the code review. A set of GitHub issues was created covering aspects that require correction. For more information, check the [issues](https://github.com/iamsiriil/sc_harmonizer01/issues) section of `sc_harmonizer01`.
+
 ---
 ### 2025-08-26
-
 * `logger = true` removed from the top of several source files.
-* **Bug exporting score**: Discovered a bug when exporting score with progressions with diminished chords. The problem steamed from `music21` not recognizing 'd' as a symbol for diminished. That was assessed by changing the trailing 'd' to a 'o', when dumping the `.txt`. That seemed to solve the problem since, in most instances, scores with diminished chords now get exported correctly, but in some instances the issue persists. That needs a bit more digging.
-* **Bug in `backtrackChords`**: In some instances the variable `voice` was wrongly invoked as `v`. For some reason that didn't trigger an error: `v not defined`.
-* **Bug with venv on Windows**: Program was not detecting Python virtual environments, on Windows, set in `score/python`. Corrected path string, in `dump.scd`, from `venv/bin/python.exe` to `venv/Scripts/python.exe`. Seems to have fixed the issue.
+* **Bug exporting score**: Discovered a bug when exporting scores with progressions containing diminished chords. The problem stemmed from `music21` not recognizing **'d'** as a symbol for diminished. This was addressed by changing the trailing **'d'** to **'o'** when dumping the `.txt`. This appears to solve the issue in most cases, though in some instances it persists and requires further digging.
+* **Bug in `backtrackChords`**: In some cases the variable `voice` was incorrectly referenced as `v`. For some reason this didn’t trigger an error (“`v` not defined”).
+* **Bug with venv on Windows**: The program was not detecting Python virtual environments on Windows set in `score/python`. Corrected the path string in `dump.scd` from `venv/bin/python.exe` to `venv/Scripts/python.exe`. This seems to have fixed the issue.
