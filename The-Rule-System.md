@@ -11,13 +11,13 @@ The rule set, currently being implemented into code is:
 | Melodic intervals |	`\enforceMelodicIntervals`	 | Determines which melodic intervals are prohibited | Set in dictionary `dicts.scd/~data[\voice][\invalidIntervals]` and enforced in function `range.scd/~resolveMelodicIntervals` |
 | Voice range |	        `\enforceVocalRange`	         | Determines the register range of each voice | Set in dictionary `dicts.scd/~data[\voice][\range]` and enforced in function `range.scd/~getChordVocalRange` | 
 | Common tones |	`\enforceCommonTones`	         | Determines whether common tones between chords should remain in the same voice | Enforced in function `range.scd/~resolveCommonTones` |
-| Parallel octaves |	`\enforceParallelOctaves`	 | Determines whether parallel octaves are allowed (does not account for hidden octaves) |
-| Parallel fifths |	`\enforceParallelFifths`	 | Determines whether parallel fifths are allowed (does not account for hidden fifths) |
-| Note duplication |	`\enforceNoteDuplicate`	         | Determines whether note duplication rules should be enforced |
-| Root duplication |	`\enforceRootDuplicate`	         | In conjunction with note duplication, specifies that the root should be repeated |
-| Third duplication |	`\enforceThirdDuplicate`	 | In conjunction with note duplication, specifies that the third should be repeated |
-| Fifth duplication |	`\enforceFifthDuplicate`	 | In conjunction with note duplication, specifies that the fifth should be repeated |
-| Chord position |	`\enforceChordPosition`	         | Determines whether a specific chord position should be enforced |
-| Root position |	`\enforceRootPosition`	         | In conjunction with chord position, specifies that root position should be enforced |
-| First inversion |	`\enforceFirstInversion`	 | In conjunction with chord position, specifies that first inversion should be enforced |
-| Second inversion |	`\enforceSecondInversion`        | In conjunction with chord position, specifies that second inversion should be enforced |
+| Parallel octaves |	`\enforceParallelOctaves`	 | Determines whether parallel octaves are allowed (does not account for hidden octaves) | Enforced in function `chordrules.scd/~checkParallelOctaves` |
+| Parallel fifths |	`\enforceParallelFifths`	 | Determines whether parallel fifths are allowed (does not account for hidden fifths) | Enforced in function `chordrules.scd/~checkParallelFifths` |
+| Note duplication |	`\enforceNoteDuplicate`	         | Determines whether note duplication rules should be enforced | Enforced in function `chordrules.scd/~checkNoteDuplicate` |
+| Root duplication |	`\enforceRootDuplicate`	         | In conjunction with note duplication, specifies that the root should be repeated |  Enforced in function `chordrules.scd/~checkNoteDuplicate` |
+| Third duplication |	`\enforceThirdDuplicate`	 | In conjunction with note duplication, specifies that the third should be repeated |  Enforced in function `chordrules.scd/~checkNoteDuplicate` |
+| Fifth duplication |	`\enforceFifthDuplicate`	 | In conjunction with note duplication, specifies that the fifth should be repeated | Enforced in function `chordrules.scd/~checkNoteDuplicate` |
+| Chord position |	`\enforceChordPosition`	         | Determines whether a specific chord position should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
+| Root position |	`\enforceRootPosition`	         | In conjunction with chord position, specifies that root position should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
+| First inversion |	`\enforceFirstInversion`	 | In conjunction with chord position, specifies that first inversion should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
+| Second inversion |	`\enforceSecondInversion`        | In conjunction with chord position, specifies that second inversion should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
