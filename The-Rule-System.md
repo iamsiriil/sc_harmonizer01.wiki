@@ -7,16 +7,16 @@ The rule set, currently being implemented into code is:
 | **Rule** | **Implementation Flag** |
 |----------|-------------------------|
 |  | \enforceVoiceCrossProhibition |
-\enforceMelodicIntervals
-\enforceVocalRange
-\enforceCommonTones
-\enforceParallelOctaves
-\enforceParallelFifths
-\enforceNoteDuplicate
-\enforceRootDuplicate
-\enforceThirdDuplicate
-\enforceFifthDuplicate
-\enforceChordPosition
-\enforceRootPosition
-\enforceFirstInversion
-\enforceSecondInversion
+|  | \enforceMelodicIntervals |
+|  | \enforceVocalRange |
+|  | \enforceCommonTones |
+|  | \enforceParallelOctaves |
+|  | \enforceParallelFifths |
+|  | \enforceNoteDuplicate |
+|  | \enforceRootDuplicate |
+|  | \enforceThirdDuplicate |
+|  | \enforceFifthDuplicate |
+|  | \enforceChordPosition |
+|  | \enforceRootPosition |
+|  | \enforceFirstInversion |
+|  | \enforceSecondInversion |
