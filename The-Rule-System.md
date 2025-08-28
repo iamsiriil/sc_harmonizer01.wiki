@@ -4,25 +4,6 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 
 The rule set, currently being implemented into code is:
 
-
-| Rule |	Enforcement Flag |	Description | Enforcement |
-|------|----------------------------|---------------|-------------|
-| Voice crossing |	`\enforceVoiceCrossProhibition`	 | Determines whether crossings between voices are allowed | Enforced in function `chordrules.scd/~checkVoiceSpacing ` |
-| Melodic intervals |	`\enforceMelodicIntervals`	 | Determines which melodic intervals are prohibited | Set in dictionary `dicts.scd/~data[\voice][\invalidIntervals]` and enforced in function `range.scd/~resolveMelodicIntervals` |
-| Voice range |	        `\enforceVocalRange`	         | Determines the register range of each voice | Set in dictionary `dicts.scd/~data[\voice][\range]` and enforced in function `range.scd/~getChordVocalRange` | 
-| Common tones |	`\enforceCommonTones`	         | Determines whether common tones between chords should remain in the same voice | Enforced in function `range.scd/~resolveCommonTones` |
-| Parallel octaves |	`\enforceParallelOctaves`	 | Determines whether parallel octaves are allowed (does not account for hidden octaves) | Enforced in function `chordrules.scd/~checkParallelOctaves` |
-| Parallel fifths |	`\enforceParallelFifths`	 | Determines whether parallel fifths are allowed (does not account for hidden fifths) | Enforced in function `chordrules.scd/~checkParallelFifths` |
-| Note duplication |	`\enforceNoteDuplicate`	         | Determines whether note duplication rules should be enforced | Enforced in function `chordrules.scd/~checkNoteDuplicate` |
-| Root duplication |	`\enforceRootDuplicate`	         | In conjunction with note duplication, specifies that the root should be repeated |  Enforced in function `chordrules.scd/~checkNoteDuplicate` |
-| Third duplication |	`\enforceThirdDuplicate`	 | In conjunction with note duplication, specifies that the third should be repeated |  Enforced in function `chordrules.scd/~checkNoteDuplicate` |
-| Fifth duplication |	`\enforceFifthDuplicate`	 | In conjunction with note duplication, specifies that the fifth should be repeated | Enforced in function `chordrules.scd/~checkNoteDuplicate` |
-| Chord position |	`\enforceChordPosition`	         | Determines whether a specific chord position should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
-| Root position |	`\enforceRootPosition`	         | In conjunction with chord position, specifies that root position should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
-| First inversion |	`\enforceFirstInversion`	 | In conjunction with chord position, specifies that first inversion should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
-| Second inversion |	`\enforceSecondInversion`        | In conjunction with chord position, specifies that second inversion should be enforced | Enforced in function `chordrules.scd/~checkChordPosition` |
-
-
 | **Rule** | **Enforcement Flag** | **Description** | **Implementation** |
 |----------|-----------------------|-----------------|---------------------|
 | Voice crossing | `\enforceVoiceCrossProhibition` | Determines whether crossings between voices are allowed | Implemented in `chordrules.scd/~checkVoiceSpacing` |
@@ -39,4 +20,5 @@ The rule set, currently being implemented into code is:
 | Root position | `\enforceRootPosition` | Along with chord position, specifies that root position should be enforced | Implemented in `chordrules.scd/~checkChordPosition` |
 | First inversion | `\enforceFirstInversion` | Along with chord position, specifies that first inversion should be enforced | Implemented in `chordrules.scd/~checkChordPosition` |
 | Second inversion | `\enforceSecondInversion` | Along with chord position, specifies that second inversion should be enforced | Implemented in `chordrules.scd/~checkChordPosition` |
+
 The enforcement flags can be found in the dictionary `dicts.scd/~rules`.
