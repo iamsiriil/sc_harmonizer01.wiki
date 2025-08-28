@@ -4,7 +4,7 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 
 The rule set, currently being implemented into code is:
 
-| **Rule** | **Enforcement Flag** | **Description** | **Implementation** |
+| **Scope** | **Enforcement Flag** | **Description** | **Implementation** |
 |----------|-----------------------|-----------------|---------------------|
 | Voice crossing | `\enforceVoiceCrossProhibition` | Determines whether crossings between voices are allowed | Implemented in `chordrules.scd/~checkVoiceSpacing` |
 | Melodic intervals | `\enforceMelodicIntervals` | Determines which melodic intervals are prohibited | Defined in `dicts.scd/~data[\voice][\invalidIntervals]`, enforced in `range.scd/~resolveMelodicIntervals` |
