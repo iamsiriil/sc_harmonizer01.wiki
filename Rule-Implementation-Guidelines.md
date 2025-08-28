@@ -4,7 +4,7 @@
 
 ## Melodic intervals
 
-* Successive leaps of a fourth, or of a fourth followed by a fifth, should be avoided in the bass (p.44).
+* Successive leaps of a fourth, or of a fourth followed by a fifth, in the same direction, should be avoided in the bass (p.44).
 * Leaps larger than a fifth should be avoided, except for octave leaps (p.45).
 
 ## Voice range
