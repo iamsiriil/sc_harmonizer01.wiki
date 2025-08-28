@@ -4,7 +4,8 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 
 The rule set, currently being implemented into code is:
 
-| **Rule** | **Implementation Flag** | 
+| **Rule** | **Implementation Flag** |
+|----------|-------------------------|
 |  | \enforceVoiceCrossProhibition |
 \enforceMelodicIntervals
 \enforceVocalRange
