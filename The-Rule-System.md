@@ -1,0 +1,3 @@
+Harmonizer 01 is a rule-based hamonizer for SuperCollider, based on classic harmony rules, as such it's the purpose of this project that many of the rules that guide voice leading, when combining four-part chords, be translated into code as a way of restraining the backtracking process. It's important to note that rules are not monolithic. They're often a product of the theoretical constructs and conceptions, that vary depending on time and context, as well as of taste and sense of aesthetics. 
+
+The primary source informing and shaping the rule system is Arnold Schöenberg's [*Theory of Harmony*](https://archive.org/details/SchoenbergArnoldTheoryOfHarmony). 
