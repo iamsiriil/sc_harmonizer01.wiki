@@ -4,14 +4,14 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 
 The rule set, currently being implemented into code is:
 
-| **Rule** | **Implementation Flag** | |
-|----------|-------------------------|-|
+| **Rule** | **Implementation Flag** | Description |
+|----------|-------------------------|-------------|
 | Voice crossing prohibition | \enforceVoiceCrossProhibition | Determines whether crossings between voices are allowed |
-|  | \enforceMelodicIntervals |
-|  | \enforceVocalRange |
-|  | \enforceCommonTones |
-|  | \enforceParallelOctaves |
-|  | \enforceParallelFifths |
+| Melodic intervals | \enforceMelodicIntervals | Determines which melodic intervals are prohibited |
+| Voice range | \enforceVocalRange | Determines the register of each voice | 
+| Common tones | \enforceCommonTones | Determines whether common tones between chords should remain in the same voice |
+| Parallel octaves | \enforceParallelOctaves | Determines whether parallel octaves are allowed (does not account for hidden octaves) | 
+| Parallel fifths | \enforceParallelFifths | Determines whether parallel fifths are allowed (does not account for hidden fifths) |
 |  | \enforceNoteDuplicate |
 |  | \enforceRootDuplicate |
 |  | \enforceThirdDuplicate |
