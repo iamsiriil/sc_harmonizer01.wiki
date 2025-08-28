@@ -6,17 +6,17 @@ The rule set, currently being implemented into code is:
 
 | **Rule** | **Implementation Flag** | Description |
 |----------|-------------------------|-------------|
-| Voice crossing | \enforceVoiceCrossProhibition | Determines whether crossings between voices are allowed |
-| Melodic intervals | \enforceMelodicIntervals | Determines which melodic intervals are prohibited |
-| Voice range | \enforceVocalRange | Determines the register of each voice | 
-| Common tones | \enforceCommonTones | Determines whether common tones between chords should remain in the same voice |
-| Parallel octaves | \enforceParallelOctaves | Determines whether parallel octaves are allowed (does not account for hidden octaves) | 
-| Parallel fifths | \enforceParallelFifths | Determines whether parallel fifths are allowed (does not account for hidden fifths) |
-| Note duplication | \enforceNoteDuplicate | Determines whether a note duplication rule should be enforced |
-| Root duplication | \enforceRootDuplicate | In conjunction with note duplication, determines that the root should be repeated |
-| Third duplication | \enforceThirdDuplicate | In conjunction with note duplication, determines that the third should be repeated |
-| Fifth duplication | \enforceFifthDuplicate | In conjunction with note duplication, determines that the fifth should be repeated |
-| Chord position | \enforceChordPosition | Determines whether a specific position should be enforced |
-| Root position | \enforceRootPosition | In conjunction with chord position, determines that root position should be enforced |
-| First inversion | \enforceFirstInversion | In conjunction with chord position, determines that first inversion should be enforced |
-| Second inversion | \enforceSecondInversion | In conjunction with chord position, determines that second inversion should be enforced |
+| Voice crossing | `\enforceVoiceCrossProhibition` | Determines whether crossings between voices are allowed |
+| Melodic intervals | `\enforceMelodicIntervals` | Determines which melodic intervals are prohibited |
+| Voice range | `\enforceVocalRange` | Determines the register of each voice | 
+| Common tones | `\enforceCommonTones` | Determines whether common tones between chords should remain in the same voice |
+| Parallel octaves | `\enforceParallelOctaves` | Determines whether parallel octaves are allowed (does not account for hidden octaves) | 
+| Parallel fifths | `\enforceParallelFifths` | Determines whether parallel fifths are allowed (does not account for hidden fifths) |
+| Note duplication | `\enforceNoteDuplicate` | Determines whether a note duplication rule should be enforced |
+| Root duplication | `\enforceRootDuplicate` | In conjunction with note duplication, determines that the root should be repeated |
+| Third duplication | `\enforceThirdDuplicate` | In conjunction with note duplication, determines that the third should be repeated |
+| Fifth duplication | `\enforceFifthDuplicate` | In conjunction with note duplication, determines that the fifth should be repeated |
+| Chord position | `\enforceChordPosition` | Determines whether a specific position should be enforced |
+| Root position | `\enforceRootPosition` | In conjunction with chord position, determines that root position should be enforced |
+| First inversion | `\enforceFirstInversion` | In conjunction with chord position, determines that first inversion should be enforced |
+| Second inversion | `\enforceSecondInversion` | In conjunction with chord position, determines that second inversion should be enforced |
