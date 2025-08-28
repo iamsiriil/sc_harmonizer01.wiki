@@ -24,7 +24,7 @@ The current vocal ranges being implemented are:
 
 ## Parallel octaves
 
-<h2> Hidden octaves <small>(not being implemented)</small></h2>
+<h2> Hidden octaves</h2> <small>(not being implemented)</small>
 
 * Hidden octaves are permissible if they occur between two middle voices, or between the top and bottom voice (p.62).
 * They work better if one voice moves by a leap of a fourth or fifth, and the other by step (p.62).
