@@ -4,9 +4,9 @@ The primary source informing and shaping the rule system is Arnold Sch√∂enberg‚Ä
 
 The rule set, currently being implemented into code is:
 
-| **Rule** | **Implementation Flag** |
-|----------|-------------------------|
-|  | \enforceVoiceCrossProhibition |
+| **Rule** | **Implementation Flag** | |
+|----------|-------------------------|-|
+| Voice crossing prohibition | \enforceVoiceCrossProhibition | Determines whether crossings between voices are allowed |
 |  | \enforceMelodicIntervals |
 |  | \enforceVocalRange |
 |  | \enforceCommonTones |
