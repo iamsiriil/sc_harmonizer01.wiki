@@ -1,7 +1,7 @@
 ```mermaid
 mindmap
   Root(start)
-  A
+   A
     B
     C
 ```
