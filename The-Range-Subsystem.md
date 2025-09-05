@@ -1,7 +1,7 @@
 ```mermaid
 flowchart TD
  subgraph Step
-  direction TD
+  direction LR
   S1[Pass arguments]
   S2[Get MIDI data for add chords]
   S3[Get chord note range per voice]
