@@ -9,7 +9,6 @@
 
 ## Voice range
 The current vocal ranges being implemented are:
-The current vocal ranges being implemented are:
 
 * **Soprano**: C4 – A5 (MIDI 60–81)
 * **Alto**: G3 – D5 (MIDI 55–74)
