@@ -15,6 +15,7 @@ flowchart LR
   subgraph MIDI 
     direction LR
     D3[CM] --> D4[Notes] --> D5[0, 4, 7, 12, 16, 19, 24, 28, 41, ..., 127]
+    D3 --> D6[Degree] --> D7[Rt, M3, P5, Rt, M3, P5, Rt, M3, P5, ..., P5]
   end
  end
  S1 --> D1
