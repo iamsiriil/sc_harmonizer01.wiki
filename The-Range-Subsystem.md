@@ -19,7 +19,9 @@ flowchart LR
   end
  end
  subgraph Function
+  direction TB
+  F1[~getChordDegreeArrays]
  end
- S1 --> D1
+ S1 --> D1 --> F1
  S2 --> D3
 ```
