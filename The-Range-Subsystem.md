@@ -1,4 +1,10 @@
 ```mermaid
 flowchart TD
-    A[progression: 'CM', 'FM', 'GM', 'CM'] --> B[Collect chords from static library]
+ subgraph Step
+ end
+ subgraph Data
+ end
+ subgraph Function
+ end
+
 ```
