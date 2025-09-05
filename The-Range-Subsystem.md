@@ -2,6 +2,6 @@
 mindmap
   Root(start)
   A
-      B
+    B
     C
 ```
