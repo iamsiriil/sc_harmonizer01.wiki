@@ -1,4 +1,4 @@
 ```mermaid
 flowChart LR
-  A["c, e, g, c2, e2, g2"]
+  id1[c, e, g, c2, e2, g2]
 ```
