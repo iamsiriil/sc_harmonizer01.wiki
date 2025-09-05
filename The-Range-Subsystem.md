@@ -1,4 +1,4 @@
 ```mermaid
 flowchart LR
-  A["[c, e, g, c2, e2, g2]"]
+  B[MIDI] --> A["[c, e, g, c2, e2, g2]"]
 ```
