@@ -1,5 +1,5 @@
 ```mermaid
-flowchart TD
+flowchart LR
  subgraph Step
   direction TB
   S1[Pass arguments]
