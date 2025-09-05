@@ -1,8 +1,7 @@
 ```mermaid
 mindmap
-Root(start)
-    A
-        B
-        C
-
+  Root(start)
+  A
+      B
+    C
 ```
