@@ -3,7 +3,7 @@ flowchart LR
  subgraph Step
   direction TB
   S1[Pass arguments]
-  S2[Get MIDI and note degree data for each chord, from static library]
+  S1 --> S2[Get MIDI and note degree data for each chord, from static library]
   S3[Get chord note range per voice]
   S4[Check for common tones]
   S5[Check for invalid melodic intervals]
