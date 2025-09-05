@@ -1,6 +1,6 @@
 ```mermaid
 flowchart LR
- subgraph Step
+ subgraph subgraph
   direction TB
   S1[Pass arguments]
   S2[Get MIDI and note degree data]
