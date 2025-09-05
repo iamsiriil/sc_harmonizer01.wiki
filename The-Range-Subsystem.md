@@ -10,7 +10,10 @@ flowchart TD
   S6[Feed to backtracking algorithm]
  end
  subgraph Data
+  direction TD
+  D1["[CM, FM, GM, CM]"]
  end
+ S1 --> D1
  subgraph Function
  end
 
