@@ -20,7 +20,7 @@ flowchart LR
     D2[CM] --> D3[Notes] --> D4[0, 4, 7, 12, 16, 19, 24, 28, 41, ..., 127]
     D2 --> D5[Degree] --> D6[Rt, M3, P5, Rt, M3, P5, Rt, M3, P5, ..., P5]
   end
-  D1 --> MIDI
+  D1 --> D2
 
  end
 
