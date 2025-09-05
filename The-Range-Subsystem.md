@@ -1,7 +1,4 @@
 ```mermaid
-mindmap
-  Root(start)
-   A
-    B
-    C
+sequenceDiagram
+  A->>B: Hello
 ```
