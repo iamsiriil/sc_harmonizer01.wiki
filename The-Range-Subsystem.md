@@ -18,6 +18,7 @@ flowchart LR
   end
  end
  S1 --> D1
+ S2 --> D3
  subgraph Function
  end
 
