@@ -12,7 +12,7 @@ flowchart LR
  subgraph Data
   direction TB
   D1["[CM, FM, GM, CM]"]
-  subgraph
+  subgraph MIDI 
     direction LR
     D3[CM] --> D4[Notes] --> D5[0, 4, 7, 12, 16, 19, 24, 28, 41, ..., 127]
   end
