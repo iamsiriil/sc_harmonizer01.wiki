@@ -1,10 +1,10 @@
 ```mermaid
 flowchart TD
  subgraph Step
-  direction LR
+  direction TB
   S1[Pass arguments]
-  S1 --> S2[Get MIDI data for add chords]
-  S2 --> S3[Get chord note range per voice]
+  S2[Get MIDI data for add chords]
+  S3[Get chord note range per voice]
   S4[Check for common tones]
   S5[Check for invalid melodic intervals]
   S6[Feed to backtracking algorithm]
