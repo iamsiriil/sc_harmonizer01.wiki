@@ -3,11 +3,11 @@ flowchart LR
  subgraph Step
   direction TB
   S1[Pass arguments]
-  S1 --> S2[Get MIDI and note degree data for each chord, from static library]
-  S2 --> S3[Get chord note range per voice]
-  S3 --> S4[Check for common tones]
-  S4 --> S5[Check for invalid melodic intervals]
-  S5 --> S6[Feed to backtracking algorithm]
+  S2[Get MIDI and note degree data for each chord, from static library]
+  S3[Get chord note range per voice]
+  S4[Check for common tones]
+  S5[Check for invalid melodic intervals]
+  S6[Feed to backtracking algorithm]
  end
  subgraph Data
   direction TB
@@ -18,9 +18,8 @@ flowchart LR
     D3 --> D6[Degree] --> D7[Rt, M3, P5, Rt, M3, P5, Rt, M3, P5, ..., P5]
   end
  end
- S1 --> D1
- S2 --> D3
  subgraph Function
  end
-
+ S1 --> D1
+ S2 --> D3
 ```
