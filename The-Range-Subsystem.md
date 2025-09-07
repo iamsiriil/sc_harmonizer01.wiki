@@ -10,7 +10,7 @@ In its current form, the process unfolds as follows:
 A call is made to `harmonizeProg`, with an array of symbols representing the progression, passed as argument.
 
 ```supercollider
-	harmonizeProg.(['CM', 'FM', 'GM', 'CM'], ...);
+harmonizeProg.(['CM', 'FM', 'GM', 'CM'], ...);
 ```
 
 ### Step Two
