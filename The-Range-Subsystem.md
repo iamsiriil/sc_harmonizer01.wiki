@@ -23,15 +23,6 @@ flowchart LR
           F5 --- I2 -->|true|F6
         end
       end
-      subgraph G2[~getNextChords]
-        subgraph G4[~getValidNotes]
-          direction TB
-          F7[~getChordVocalRange]
-          F8[~resolveMelodicIntervals]
-          F9[~resolveCommonTones]
-          F7 --> F8 --> F9
-        end
-      end
     end
     F1 --> G1
     F1 --> G2
