@@ -45,9 +45,27 @@ Once step two is complete and all chord data is properly stored in `data[\chords
 
 ### Step Four
 
-It’s inside these wrapper functions that `~getValidNotes` is called to manage voice ranges for each of the chords. This is achieved by, first, collecting all chord notes within the range of each voice (`~getChordVocalRange`), and then, depending on the rule’s setup, checking for invalid melodic intervals (`~resolveMelodicIntervals`) as well as checking whether common tones exist within each voice (`~resolveCommonTones`). These last two checks only occur from the second chord onwards as they presuppose there being a previous chord.
+It’s inside these wrapper functions that `~getValidNotes`, is called to manage voice ranges for each of the chords. This is achieved by calling the function `~getChordVocalRange`, which collects all chord notes that fall within the register of each voice, from the `notes` range of the chord about to be built and returns a dictionary. 
 
-### Step Four
+As an example, given the note range stored in `data['chords']['CM']`:
+
+```supercollider
+[0, 4, 7, 12, 16, 19, 24, 28, 31, 36, 40, 43, 48, 52, 55, 60, 64, 67, 72, 76, 79, 84, 88, 91, 96, 100, 103, 108, 112, 115, 120, 124, 127]
+```
+
+We get the following dictionary:
+
+```supercollider
+Dictionary[
+	'bas' -> [40, 43, 48, 52, 55, 60],
+	'ten' -> [48, 52, 55, 60, 64, 67],
+	'alt' -> [55, 60, 64, 67, 72],
+	'spn' -> [60, 64, 67, 72, 76, 79]
+]
+```
+
+
+### Step Five
 
 Once this process is complete, we’re left with four sequences of valid candidate notes, ready to be passed to `~backtrackChords`. 
 
