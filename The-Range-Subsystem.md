@@ -51,6 +51,8 @@ It’s inside these wrapper functions that `~getValidNotes` is called to manage 
 
 Once this process is complete, we’re left with four sequences of valid candidate notes, ready to be passed to `~backtrackChords`. 
 
+<!---
+
 ```mermaid
 ---
 config:
@@ -76,3 +78,5 @@ flowchart LR
     F1 ~~~ G1
   end
 ```
+
+--->
