@@ -1,3 +1,6 @@
+> [!NOTE]  
+> Page under construction
+
 ### News & Updates
 
 * [Development Journal](https://github.com/iamsiriil/sc_harmonizer01/wiki/Development-Journal)
