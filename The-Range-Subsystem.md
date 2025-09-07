@@ -17,7 +17,7 @@ flowchart LR
           F4[~getChordVocalRange]
           F5[~resolveMelodicIntervals]
           F6[~resolveCommonTones]
-          F4 -"if \enforceMelodicIntervals = true"-> F5 --> F6
+          F4 -if \enforceMelodicIntervals = true-> F5 --> F6
         end
       end
       subgraph G2[~getNextChords]
