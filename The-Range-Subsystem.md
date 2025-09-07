@@ -21,16 +21,16 @@ Inside `harmonizeProg`, the progression is passed to `~getChordDegreeArrays`, wh
 
 Dictionary[
     ‘CM’  -> Dictionary[
-	‘notes -> [0, 4, 7, 12, 16, 19, …],
-	‘degree’ -> [“Rt”, “M3”, “P5”, …] 
+        ‘notes -> [0, 4, 7, 12, 16, 19, …],
+        ‘degree’ -> [“Rt”, “M3”, “P5”, …] 
     ],
     ‘FM’ -> Dictionary[
-	‘notes’ -> [0, 5, 9, 12, 17, 31, …],
-	‘degree’ -> [“P5”, “Rt”, “M3”, …]
+        ‘notes’ -> [0, 5, 9, 12, 17, 31, …],
+        ‘degree’ -> [“P5”, “Rt”, “M3”, …]
     ],
     ‘GM’ -> Dictionary[
-	‘notes’ -> [2, 7, 11, 14, 19, 23, …],
-	‘degree’ -> [“P5”, “Rt”, “M3”, …]
+        ‘notes’ -> [2, 7, 11, 14, 19, 23, …],
+        ‘degree’ -> [“P5”, “Rt”, “M3”, …]
     ]
 ]
 ```
