@@ -11,7 +11,7 @@ flowchart LR
     F1["~getChordDegreeArrays"]
     subgraph "~backtrackProg"
       direction TB
-      subgraph G1[~getFirstChords/~getNextChords]
+      subgraph G1["~getFirstChords/~getNextChords"]
         subgraph G3[~getValidNotes]
           direction TB
           F4[~getChordVocalRange]
