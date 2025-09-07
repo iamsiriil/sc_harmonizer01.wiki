@@ -19,8 +19,8 @@ flowchart LR
           F6[~resolveCommonTones]
           I1{\enforceMelodicIntervals}
           I2{\enforceCommonTones}
-          I1 -->|true|F5
-          I2 -->|true|F6
+          F4--I1 -->|true|F5
+          F5--I2 -->|true|F6
         end
       end
       subgraph G2[~getNextChords]
