@@ -20,7 +20,7 @@ Inside `harmonizeProg`, the progression is passed to `~getChordDegreeArrays`, wh
 ```supercollider
 
 data['chords'] = Dictionary[
-    'CM'  -> Dictionary[
+    'CM' -> Dictionary[
         'notes' -> [0, 4, 7, 12, 16, 19, …],
         'degree' -> ["Rt", "M3", "P5", "Rt", "M3", "P5", …]
     ],
