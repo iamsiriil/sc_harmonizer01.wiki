@@ -12,7 +12,13 @@ flowchart LR
     subgraph "~backtrackProg"
       direction TB
       subgraph G1[~getFirstChords]
-        F2["~getValidNotes"]
+        subgraph G3[~getValidNotes]
+          direction TB
+          F4[~getChordVocalRange]
+          F5[~resolveMelodicIntervals]
+          F6[~resolveCommonTones]
+          F4 --> F5 --> F6
+        end
       end
       subgraph G2[~getNextChords]
         F3["~getValidNotes"]
