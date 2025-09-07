@@ -13,9 +13,9 @@ flowchart LR
   subgraph "~harmonizeProg"
     direction TB
     F1["~getChordDegreeArrays"]
-    subgraph "~backtrackProg"
+    subgraph G1["~backtrackProg"]
       direction TB
-      subgraph G1["~getFirstChords/~getNextChords"]
+      subgraph G2["~getFirstChords/~getNextChords"]
         subgraph G3[~getValidNotes]
           direction TB
           F4[~getChordVocalRange]
@@ -26,6 +26,6 @@ flowchart LR
         end
       end
     end
-    F1 --> G1
+    F1 ~~~ G1
   end
 ```
