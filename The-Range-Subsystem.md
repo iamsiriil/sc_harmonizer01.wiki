@@ -15,7 +15,7 @@ A call is made to `harmonizeProg`, with an array of symbols representing the pro
 
 #### Step Two
 
-Inside `harmonizeProg`, the progression is passed to `~getChordDegreeArrays`, which gathers all MIDI note ranges, as well as a degree array, which maps all chord notes to its degree representation (e.g. Rt, M3, P5) by index position, and returns nested dictionaries with the data, formatted as such:
+Inside `harmonizeProg`, the progression is passed to `~getChordDegreeArrays`, which gathers all MIDI note ranges, as well as a degree array, which maps all chord notes to its degree representation (e.g. *Rt* - root, *M3* - major third, *P5* - perfect fifth) by index position, and returns nested dictionaries with the data, formatted as such:
 	
 ```supercollider
 
