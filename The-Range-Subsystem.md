@@ -21,7 +21,13 @@ flowchart LR
         end
       end
       subgraph G2[~getNextChords]
-        F3["~getValidNotes"]
+        subgraph G4[~getValidNotes]
+          direction TB
+          F7[~getChordVocalRange]
+          F8[~resolveMelodicIntervals]
+          F9[~resolveCommonTones]
+          F7 --> F8 --> F9
+        end
       end
     end
     F1 --> G1
