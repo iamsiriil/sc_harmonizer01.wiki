@@ -1,5 +1,5 @@
 ### 2025-09-07
-* While writing the wiki page *The Range Subsystem* I noticed once again the issue regarding the removal of invalid notes. Currently the program removes invalid notes from the `validNotes` sets, given a list of invalid melodic intervals. As it is currently set up, if any of the voices reaches either limit of its register, melodic leaps, over an octave, can occur. This needs to be corrected. One way would be to list only the valid intervals and then use `select`, instead of `reject`. Alternatively, a more comprehensive, longer, list of invalid intervals has to be provided to the program.
+* While writing the wiki page *The Range Subsystem* I noticed, once again, the issue regarding the removal of invalid notes. Currently the program removes invalid notes from the `validNotes` sets, given a list of invalid melodic intervals for each voice. As it's currently set up, if any of the voices reaches either limit of its register, melodic leaps over an octave can occur. This needs to be corrected. One way would be to list only the valid intervals and then use `select`, instead of `reject`. Alternatively, a more comprehensive list of invalid intervals should be provided to the program.
 
 ---
 ### 2025-08-28
