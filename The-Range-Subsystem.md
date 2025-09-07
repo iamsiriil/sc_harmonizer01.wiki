@@ -37,7 +37,14 @@ data['chords'] = Dictionary[
 
 ### Step Three
 
-Once step two is complete and all chord data is properly stored in `data[\chords]`, the backtracking process begins, and the data dictionary is passed to `~backtrackProg`. `~backtrackProg` traverses the original progression passed as argument and for each of the chords calls either `~getFirstChords` or `~getNextChords`. Both these functions are wrappers to `~backtrackChords` and work by setting up the necessary data so that the chord generating process can occur. 
+Once step two is complete and all chord data is properly stored in `data[\chords]`, the backtracking process begins, and the data dictionary is passed to `~backtrackProg`. `~backtrackProg` traverses the original progression passed as argument and for each of the chords calls either `~getFirstChords` or `~getNextChords`. Both these functions are wrappers to `~backtrackChords` and work by setting up the necessary data so that the chord generating process can occur.
+
+```supercollider
+~backtrackProg.(data, ...);
+```
+
+### Step Four
+
 It’s inside these wrapper functions that `~getValidNotes` is called to manage voice ranges for each of the chords. This is achieved by, first, collecting all chord notes within the range of each voice (`~getChordVocalRange`), and then, depending on the rule’s setup, checking for invalid melodic intervals (`~resolveMelodicIntervals`) as well as checking whether common tones exist within each voice (`~resolveCommonTones`). These last two checks only occur from the second chord onwards as they presuppose there being a previous chord.
 
 ### Step Four
