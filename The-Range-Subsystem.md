@@ -67,7 +67,24 @@ Dictionary[
 
 ### Step Five
 
-Once this process is complete, we’re left with four sequences of valid candidate notes, ready to be passed to `~backtrackChords`. 
+If the flag `\enforceMelodicIntervals` is set to `true`, the function `~resolveMelodicIntervals` is called to detect and remove any notes that form an invalid melodic interval with the note set in the same voice of the previous chord. This process is repeated for each of the voices. Naturally this check can only occur from the second chord onward.
+
+As an example, and taking the *F Major* chord,  *F2 – C3 – A3 - F4*, as the previous chord:
+
+```supercollider
+[41, 48, 57, 65]  // bas,  ten,  alt,  spn
+```
+
+We get:
+
+```supercollider
+validNotes = Dictionary[
+    ‘bas’ -> [40, 43, 48],    // removed 52, 55, 60 (E3, G3, C3)
+    ‘ten’ -> [52, 55],        // removed 48, 60, 64, 67 (C3, C4, E4, G4)
+    ‘alt’ -> [55, 60, 64],    // removed 67, 72 (G4, C5)
+    ‘spn’ -> [60, 64, 67, 72] // removed 76, 79 (E5, G5)
+]
+```
 
 <!---
 
