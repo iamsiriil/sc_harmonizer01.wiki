@@ -25,6 +25,5 @@ flowchart LR
       end
     end
     F1 --> G1
-    F1 --> G2
   end
 ```
