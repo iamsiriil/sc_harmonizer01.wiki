@@ -1,4 +1,4 @@
-### Harmonizer 01 Wiki
+### Harmonizer01 Wiki
 
 * [Home](https://github.com/iamsiriil/sc_harmonizer01/wiki)
 
