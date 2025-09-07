@@ -6,7 +6,15 @@ The range subsystem handles all MIDI chord ranges so they can be used to generat
 ```mermaid
 flowchart LR
 
- subgraph "~harmonizeProg.(progression)"
-  
- end
+  subgraph "~harmonizeProg"
+    direction TB
+    F1["~getChordDegreeArrays"]
+    subgraph "~backtrackProg"
+      direction TB
+      subgraph "~getFirstChords"
+      end
+      subgraph "~getNextChords"
+      end
+    end
+  end
 ```
