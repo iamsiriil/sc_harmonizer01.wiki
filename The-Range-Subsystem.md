@@ -11,14 +11,14 @@ flowchart LR
     F1["~getChordDegreeArrays"]
     subgraph "~backtrackProg"
       direction TB
-      subgraph G[~getFirstChords]
+      subgraph G1[~getFirstChords]
         F2["~getValidNotes"]
       end
-      subgraph "~getNextChords"
+      subgraph G2[~getNextChords]
         F3["~getValidNotes"]
       end
     end
-    F1 --> G
-    F1 --> F3
+    F1 --> G1
+    F1 --> G2
   end
 ```
