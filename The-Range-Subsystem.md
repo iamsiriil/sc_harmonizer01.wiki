@@ -25,7 +25,7 @@ data['chords'] = Dictionary[
         'degree' -> ["Rt", "M3", "P5", "Rt", "M3", "P5", …]
     ],
     'FM' -> Dictionary[
-        'notes' -> [0, 5, 9, 12, 17, 31, …],
+        'notes' -> [0, 5, 9, 12, 17, 21, …],
         'degree' -> ["P5", "Rt", "M3", "P5", "Rt", "M3", …]
     ],
     'GM' -> Dictionary[
