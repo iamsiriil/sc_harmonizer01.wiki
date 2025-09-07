@@ -56,7 +56,7 @@ As an example, given the note range stored in `data['chords']['CM']`:
 We get the following dictionary:
 
 ```supercollider
-Dictionary[
+validNotes = Dictionary[
 	'bas' -> [40, 43, 48, 52, 55, 60],
 	'ten' -> [48, 52, 55, 60, 64, 67],
 	'alt' -> [55, 60, 64, 67, 72],
@@ -79,10 +79,10 @@ We get:
 
 ```supercollider
 validNotes = Dictionary[
-    ‘bas’ -> [40, 43, 48],    // removed 52, 55, 60 (E3, G3, C3)
-    ‘ten’ -> [52, 55],        // removed 48, 60, 64, 67 (C3, C4, E4, G4)
-    ‘alt’ -> [55, 60, 64],    // removed 67, 72 (G4, C5)
-    ‘spn’ -> [60, 64, 67, 72] // removed 76, 79 (E5, G5)
+    'bas' -> [40, 43, 48],    // removed 52, 55, 60 (E3, G3, C3)
+    'ten' -> [52, 55],        // removed 48, 60, 64, 67 (C3, C4, E4, G4)
+    'alt' -> [55, 60, 64],    // removed 67, 72 (G4, C5)
+    'spn' -> [60, 64, 67, 72] // removed 76, 79 (E5, G5)
 ]
 ```
 
