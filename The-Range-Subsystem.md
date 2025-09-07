@@ -16,7 +16,9 @@ flowchart LR
     subgraph "~backtrackProg"
       direction TB
       subgraph G1
+        ---
         title: "~getFirstChords/~getNextChords"
+        ---
         subgraph G3[~getValidNotes]
           direction TB
           F4[~getChordVocalRange]
