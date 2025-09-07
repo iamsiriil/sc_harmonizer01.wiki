@@ -35,7 +35,7 @@ data['chords'] = Dictionary[
 ]
 ```
 
-At this stage, `notes` is type-cast to `OrderedIdentitySet`, since it allows for set operations to be performed when gathering valid notes for each of the voices, checking for invalid melodic intervals and enforcing common tones. During backtrack, when testing is necessary to assert that candidate notes are valid, `notes` gets temporarily type-cast to `Array`. This is achieved by calling the utility functions `~getNoteDegree` and `~getChordNotesDegree`.
+At this stage, `notes` is type-cast to `supercollider OrderedIdentitySet`, since it allows for set operations to be performed when gathering valid notes for each of the voices, checking for invalid melodic intervals and enforcing common tones. During backtrack, when testing is necessary to assert that candidate notes are valid, `notes` gets temporarily type-cast to `Array`. This is achieved by calling the utility functions `~getNoteDegree` and `~getChordNotesDegree`.
 
 #### Step Three
 
