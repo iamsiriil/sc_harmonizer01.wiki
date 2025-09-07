@@ -12,9 +12,13 @@ flowchart LR
     subgraph "~backtrackProg"
       direction TB
       subgraph "~getFirstChords"
+        F2["~getValidNotes"]
       end
       subgraph "~getNextChords"
+        F3["~getValidNotes"]
       end
     end
+    F1 --> F2
+    F1 --> F3
   end
 ```
