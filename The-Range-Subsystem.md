@@ -19,7 +19,7 @@ Inside `harmonizeProg`, the progression is passed to `~getChordDegreeArrays`, wh
 	
 ```supercollider
 
-Dictionary[
+data['chords'] = Dictionary[
     'CM'  -> Dictionary[
         'notes' -> [0, 4, 7, 12, 16, 19, …], // As Ordered Identity Set
         'degree' -> [“Rt”, “M3”, “P5”, …]    // As Array
