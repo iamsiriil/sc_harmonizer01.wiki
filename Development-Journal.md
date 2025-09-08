@@ -1,3 +1,8 @@
+### 2025-09-08
+* All validator functions were tested, and the updated code pushed to the development branch.
+* I want to finish all handler functions for `~harmonizeProg` before merging the development and master branches. I currently have `~testArguments` and `~initData`. Next step is to implement handlers for the parameters `sustain` and `score`. A new GitHub issue was created to this end.
+
+---
 ### 2025-09-07
 * While writing the wiki page *The Range Subsystem* I noticed, once again, the issue regarding the removal of invalid notes. Currently the program removes invalid notes from the `validNotes` sets, given a list of invalid melodic intervals for each voice. As it's currently set up, if any of the voices reaches either limit of its register, melodic leaps over an octave can occur. This needs to be corrected. One way would be to list only the valid intervals and then use `select`, instead of `reject`. Alternatively, a more comprehensive list of invalid intervals should be provided to the program.
 
