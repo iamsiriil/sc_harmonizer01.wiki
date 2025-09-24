@@ -5,7 +5,7 @@
 
 * Voice crossing should be avoided (p.40).
 
-> Currently the function `~checkVoiceSpacing`, along with the flag `\enforceVoiceCrossProhibition` set to `true`, ensures that no voice crossings occur.\ This rule could be made more flexible by...
+> Currently the function `~checkVoiceSpacing`, along with the flag `\enforceVoiceCrossProhibition` set to `true`, ensures that no voice crossings occur. This rule could be made more flexible by...
 
 ## Melodic intervals
 
