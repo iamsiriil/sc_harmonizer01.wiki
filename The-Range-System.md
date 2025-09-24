@@ -86,7 +86,7 @@ validNotes = Dictionary[
 ]
 ```
 
-### Step Five
+### Step Six
 
 If the flag `\enforceCommonTones` is set to `true`, the function `~resolveCommonTones` is called to detect any common tones between a previous chord, and the current listing of valid notes, per voice. If it finds common tones, all other valid notes are removed.
 
