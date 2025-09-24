@@ -5,6 +5,8 @@
 
 * Voice crossing should be avoided (p.40).
 
+> Currently the function `~checkVoiceSpacing`, along with the flag `\enforceVoiceCrossProhibition` set to `true`, ensures that no voice crossings occur.
+
 ## Melodic intervals
 
 * Successive leaps of a fourth, or of a fourth followed by a fifth, in the same direction, should be avoided in the bass (p.44).
