@@ -23,12 +23,15 @@ The current vocal ranges being implemented are:
 * **Tenor**: C3 – G4 (MIDI 48–67)
 * **Bass**: E2 – C4 (MIDI 40–60)
 
-> Voice registers are described in `data[\voice][\range]`. They're used to filter valid notes, from complete MIDI note ranges, in the function `~getChordVocalRange`. 
+> Voice registers are described in `data[\voice][\range]`. They're used to filter valid notes, from complete MIDI note ranges, in the function `~getChordVocalRange`.
+
 <!-- Voice spacing -->
 
 ## Common tones
 
 * As a matter of principle, common tones should be maintained in the same voice (p.39).
+
+> Common tones enforcement is flagged by `\enforceCommonTones` and enforces with the function `~resolveCommonTones`. Currently, it does not allow for common tones in the bass to be sustained, and it either sustains all existing common tones, or none.
 
 ## Parallel octaves
 
