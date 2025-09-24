@@ -13,7 +13,7 @@
 > Not currently implemented. This would require a function to check the melodic movement of the bass across three successive chords. If implemented, it should be included as a progression rule.
 
 * Leaps larger than a fifth should be avoided, except for octave leaps (p.45).
-> Already implemented through a listing of valid intervals in `data[\voice][\validIntervals]`, and enforced in function `~resolveMelodicIntervals` along with the flag `\enforceMelodicIntervals`.
+> Already implemented through a listing of valid intervals in `data[\voice][\validIntervals]`, and enforced in function `~resolveMelodicIntervals`. Its enforcement is determined by the flag `\enforceMelodicIntervals`.
 
 ## Voice range
 The current vocal ranges being implemented are:
