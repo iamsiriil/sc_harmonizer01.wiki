@@ -56,7 +56,9 @@ progState[\ruleEnforcement] = Dictionary[
         [\enforceParallelFifths, false],
         [\enforceParallelOctaves, false]
     ],
-    1 -> [...]
+    1 -> [...],
+    2 -> [...],
+    3 -> [...]
 ]
 
 ```
