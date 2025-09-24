@@ -5,10 +5,10 @@ Once a call as been made to the function `~harmonizeProg`, with a valid progress
 
 ### Step 2
 Inside `~progParser` each of the ciphers are broken into the following atomized data:
-•	Chord type
-•	Root
-•	Distance from previous root (ascending interval)
-•	(The complete cipher is also stored)
+* Chord type
+* Root
+* Distance from previous root (ascending interval)
+* (The complete cipher is also stored)
 
 This data is then stored in dictionaries. `~progParser` also calls the function `~rootDistance` to determine the distance between roots.
 
