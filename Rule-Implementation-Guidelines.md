@@ -31,7 +31,7 @@ The current vocal ranges being implemented are:
 
 * As a matter of principle, common tones should be maintained in the same voice (p.39).
 
-> Common tones enforcement is flagged by `\enforceCommonTones` and enforces with the function `~resolveCommonTones`. Currently, it does not allow for common tones in the bass to be sustained, and it either sustains all existing common tones, or none.
+> Common tone enforcement is flagged by `\enforceCommonTones` and enforced with the function `~resolveCommonTones`. Currently, it does not allow for common tones in the bass to be sustained, and, apart from the bass, it either sustains all existing common tones or none.
 
 ## Parallel octaves
 
