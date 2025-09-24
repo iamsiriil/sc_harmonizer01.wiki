@@ -40,11 +40,15 @@ The current vocal ranges being implemented are:
 * Hidden octaves are permissible if they occur between two middle voices, or between the top and bottom voice (p.62).
 * They work better if one voice moves by a leap of a fourth or fifth, and the other by step (p.62).
 
+> In its current form, the rule system does not check for hidden octaves.
+
 ## Parallel fifths
 
 ## Hidden fifths
 
 * Hidden fifths are permissible if they occur between two middle voices, or between the top and bottom voice (p.62).
+
+> In its current form, the rule system does not check for hidden fifths.
 
 ## Note duplication
 
