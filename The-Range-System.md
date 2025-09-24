@@ -101,38 +101,8 @@ We get:
 ```supercollider
 validNotes = Dictionary[
     'bas' -> [40, 43, 48],    // unchanged
-    'ten' -> [48],            // Only kept the common tone, 48
+    'ten' -> [48],            // Only the common tone, 48, is kept
     'alt' -> [55, 60, 64],    // unchanged
     'spn' -> [60, 64, 67, 72] // unchanged
 ]
 ```
-
-<!---
-
-```mermaid
----
-config:
-  markdownAutoWrap: true
----
-flowchart LR
-
-  subgraph "~harmonizeProg"
-    direction TB
-    F1["~getChordDegreeArrays"]
-    subgraph G1["~backtrackProg"]
-      direction TB
-      subgraph G2["~getXChords"]
-        subgraph G3[~getValidNotes]
-          direction TB
-          F4[~getChordVocalRange]
-          F5[~resolveMelodicIntervals]
-          F6[~resolveCommonTones]
-
-        end
-      end
-    end
-    F1 ~~~ G1
-  end
-```
-
---->
