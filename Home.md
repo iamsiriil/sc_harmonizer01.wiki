@@ -12,3 +12,6 @@
 * [The Rule System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
 * The Backtracking System
 
+### Implementation Details
+
+* [Rule Implementation Guidelines](https://github.com/iamsiriil/sc_harmonizer01/wiki/Rule-Implementation-Guidelines)
