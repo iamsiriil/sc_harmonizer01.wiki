@@ -1,3 +1,7 @@
+### 2025-09-24
+* New page added to wiki, The Parsing System.
+
+---
 ### 2025-09-08
 * All validator functions were tested, and the updated code pushed to the development branch.
 * I want to finish all handler functions for `~harmonizeProg` before merging the development and master branches. I currently have `~testArguments` and `~initData`. Next step is to implement handlers for the parameters `sustain` and `score`. A new GitHub issue was created to this end.
