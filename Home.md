@@ -7,7 +7,7 @@
 
 ### Subsystems
 
-* The Parsing System
+* [The Parsing System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Parsing-System)
 * [The Range System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Range-System)
 * [The Rule System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
 * The Backtracking System
