@@ -8,6 +8,6 @@
 
 ### Subsystems
 
-* [The Range Subsystem](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Range-Subsystem)
-* [The Rule Subsystem](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-Subsystem)
+* [The Range System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Range-System)
+* [The Rule System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
     * [Rule Implementation Guidelines](https://github.com/iamsiriil/sc_harmonizer01/wiki/Rule-Implementation-Guidelines)
