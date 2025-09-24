@@ -2,6 +2,7 @@
 * New page added to wiki, The Parsing System.
 * A new merge was performed, between the Development and Master branches, to include the new validation system. The validation system is comprised of a series of test functions that assert argument validity, when calling on `~harmonizeProg`. Unit-tests and fixtures were also added to test the `~testArguments` function.
 * I'm testing using a list of valid intervals, instead of invalid, as it was. It's simpler and requires a smaller sequences of numbers. The `~resolveMelodicIntervals` function was changed to include the method `select`, instead of `reject`. It's not giving me the same problems it did in the past, namely to interfere with the sustain functionality. An issue I didn't really understand at the time.
+* Some remarks were added to the rules listed in *Rule Enforcement Guidelines*, pertaining to how these rules are being implemented.
 
 ---
 ### 2025-09-08
