@@ -86,6 +86,27 @@ validNotes = Dictionary[
 ]
 ```
 
+### Step Five
+
+If the flag `\enforceCommonTones` is set to `true`, the function `~resolveCommonTones` is called to detect any common tones between a previous chord, and the current listing of valid notes, per voice. If it finds common tones, all other valid notes are removed.
+
+Keeping with the previous example, of a *F Major* chord,  *F2 – C3 – A3 - F4*:
+
+```supercollider
+[41, 48, 57, 65]  // bas,  ten,  alt,  spn
+```
+
+We get:
+
+```supercollider
+validNotes = Dictionary[
+    'bas' -> [40, 43, 48],    // unchanged
+    'ten' -> [48],            // Only kept the common tone, 48
+    'alt' -> [55, 60, 64],    // unchanged
+    'spn' -> [60, 64, 67, 72] // unchanged
+]
+```
+
 <!---
 
 ```mermaid
