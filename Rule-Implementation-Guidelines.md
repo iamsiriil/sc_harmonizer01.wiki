@@ -5,12 +5,15 @@
 
 * Voice crossing should be avoided (p.40).
 
-> Currently the function `~checkVoiceSpacing`, along with the flag `\enforceVoiceCrossProhibition` set to `true`, ensures that no voice crossings occur. This rule could be made more flexible by...
+> Currently the function `~checkVoiceSpacing`, along with the flag `\enforceVoiceCrossProhibition` set to `true`, ensures that no voice crossings occur.
 
 ## Melodic intervals
 
 * Successive leaps of a fourth, or of a fourth followed by a fifth, in the same direction, should be avoided in the bass (p.44).
+> Not currently implemented. This would require a function to check the melodic movement of the bass across three successive chords. If implemented, it should be included as a progression rule.
+
 * Leaps larger than a fifth should be avoided, except for octave leaps (p.45).
+> Already implemented through a listing of valid intervals in `data[\voice][\validIntervals]`, and enforced in function `~resolveMelodicIntervals` along with the flag `\enforceMelodicIntervals`.
 
 ## Voice range
 The current vocal ranges being implemented are:
