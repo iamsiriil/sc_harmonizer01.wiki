@@ -47,3 +47,11 @@ parsedChords = Dictionary[
 ### Step 3
 
 After the initial data breakdown, the function `~setRules` is called to determine which rules are to be enforced for each chord. This function still needs work. It is at this level that most rule guidelines can be implemented. 
+
+```supercollider
+progState[\ruleEnforcement] = Dictionary[
+    0 -> [[\enforceMelodicIntervals, false], [\enforceCommonTones, false], [\enforceParallelFifths, false], [\enforceParallelOctaves, false],
+    1 -> [...]
+]
+
+```
