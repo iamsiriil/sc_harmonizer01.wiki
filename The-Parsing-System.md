@@ -50,7 +50,12 @@ After the initial data breakdown, the function `~setRules` is called to determin
 
 ```supercollider
 progState[\ruleEnforcement] = Dictionary[
-    0 -> [[\enforceMelodicIntervals, false], [\enforceCommonTones, false], [\enforceParallelFifths, false], [\enforceParallelOctaves, false],
+    0 -> [
+        [\enforceMelodicIntervals, false],
+        [\enforceCommonTones, false],
+        [\enforceParallelFifths, false],
+        [\enforceParallelOctaves, false]
+    ],
     1 -> [...]
 ]
 
