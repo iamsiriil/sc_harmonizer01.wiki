@@ -23,6 +23,7 @@ The current vocal ranges being implemented are:
 * **Tenor**: C3 – G4 (MIDI 48–67)
 * **Bass**: E2 – C4 (MIDI 40–60)
 
+> Voice registers are described in `data[\voice][\range]`. They're used to filter valid notes, from complete MIDI note ranges, in the function `~getChordVocalRange`. 
 <!-- Voice spacing -->
 
 ## Common tones
