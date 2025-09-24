@@ -41,12 +41,6 @@ The current vocal ranges being implemented are:
 
 * The first tone to be considered for doubling is the root, then the fifth, and finally the third (p.36, 59).
 
-## Root duplication
-
-## Third duplication
-
-## Fifth duplication
-
 ## Chord position
 
 ## Root position
