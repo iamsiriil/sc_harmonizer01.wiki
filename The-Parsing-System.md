@@ -15,5 +15,35 @@ Inside `~progParser` each of the ciphers are broken into the following atomized 
 
 This data is then stored in dictionaries. `~progParser` also calls the function `~rootDistance` to determine the distance between roots.
 
+```supercollider
+parsedChords = Dictionary[
+    0 -> Dictionary[
+        \cipher -> 'CM',
+        \type -> "M",
+        \root -> "C"
+        \distance -> 0
+    ],
+    1 -> Dictionary[
+        \cipher -> 'FM',
+        \type -> "M",
+        \root -> "F",
+        \distance -> 5
+    ],
+    2 -> Dictionary[
+        \cipher -> 'GM',
+        \type -> "M",
+        \root -> "G",
+        \distance -> 2
+    ],
+    3 -> Dictionary[
+        \cipher -> 'CM',
+        \type -> "M",
+        \root -> "C",
+        \distance -> 5
+    ]
+]
+```
+
+
 Step 3
 After the initial data breakdown, the function `~setRules` is called to determine which rules are to be enforced for each chord. This function still needs work. It is at this level that most rule guidelines can be implemented. 
