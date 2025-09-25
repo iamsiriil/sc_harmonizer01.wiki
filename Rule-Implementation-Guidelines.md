@@ -4,7 +4,7 @@
 ## Voice crossing
 
 * Voice crossing should be avoided (p.40).
-
+> [!note]
 > The rule is flagged by `\enforceVoiceCrossProhibition`, and enforced with the function `~checkVoiceSpacing`. Currently the rule either applies to all, or none of the voices.
 
 ## Melodic intervals
