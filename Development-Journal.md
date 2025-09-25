@@ -1,3 +1,7 @@
+### 2025-09-25
+* The issue with valid melodic intervals has been solved, and the fixtures for the unit-test to the function `~resolveMelodicIntervals` has been corrected to account for a greater number of exclusions. 
+
+---
 ### 2025-09-24
 * New page added to wiki, The Parsing System.
 * A new merge was performed, between the Development and Master branches, to include the new validation system. The validation system is comprised of a series of test functions that assert argument validity, when calling on `~harmonizeProg`. Unit-tests and fixtures were also added to test the `~testArguments` function.
