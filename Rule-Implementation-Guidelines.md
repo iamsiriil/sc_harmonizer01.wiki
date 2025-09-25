@@ -16,12 +16,12 @@
 > Valid intervals described in `data[\voice][\validIntervals]`. The rule is flagged by `\enforceMelodicIntervals`, and enforced with the function `~resolveMelodicIntervals`. Currently there is no way of changing the listing of valid intervals dynamically, during backtrack. 
 
 ## Voice range
-The current vocal ranges being implemented are:
+Current vocal ranges being implemented, and according to Schöenberg's Theory of Harmony (p.35):
 
 * **Soprano**: C4 – A5 (MIDI 60–81)
-* **Alto**: G3 – D5 (MIDI 55–74)
-* **Tenor**: C3 – G4 (MIDI 48–67)
-* **Bass**: E2 – C4 (MIDI 40–60)
+* **Alto**: G3 – E5 (MIDI 55–76)
+* **Tenor**: C3 – A4 (MIDI 48–69)
+* **Bass**: E2 – D4 (MIDI 40–62)
 
 > Voice registers are described in `data[\voice][\range]`. The function `~getChordVocalRange` filters MIDI chord note ranges, to that of each vocal register.
 
