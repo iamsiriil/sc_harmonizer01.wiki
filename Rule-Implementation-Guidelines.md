@@ -5,7 +5,7 @@
 
 * Voice crossing should be avoided (p.40).
 
-> Currently the function `~checkVoiceSpacing`, along with the flag `\enforceVoiceCrossProhibition` set to `true`, ensures that no voice crossings occur.
+> The rule is flagged by `\enforceVoiceCrossProhibition`, and enforced with the function `~checkVoiceSpacing`. Currently the rule either applies to all, or none of the voices.
 
 ## Melodic intervals
 
@@ -13,7 +13,7 @@
 > Not currently implemented. This would require a function to check the melodic movement of the bass across three successive chords. If implemented, it should be included as a progression rule.
 
 * Leaps larger than a fifth should be avoided, except for octave leaps (p.45).
-> Already implemented through a listing of valid intervals in `data[\voice][\validIntervals]`, and enforced in function `~resolveMelodicIntervals`. Its enforcement is determined by the flag `\enforceMelodicIntervals`.
+> Valid intervals described in `data[\voice][\validIntervals]`. The rule is flagged by `\enforceMelodicIntervals`, and enforced with the function `~resolveMelodicIntervals`. Currently there is no way of changing the listing of valid intervals dynamically, during backtrack. 
 
 ## Voice range
 The current vocal ranges being implemented are:
@@ -23,7 +23,7 @@ The current vocal ranges being implemented are:
 * **Tenor**: C3 – G4 (MIDI 48–67)
 * **Bass**: E2 – C4 (MIDI 40–60)
 
-> Voice registers are described in `data[\voice][\range]`. They're used to filter valid notes, from complete MIDI note ranges, in the function `~getChordVocalRange`.
+> Voice registers are described in `data[\voice][\range]`. The function `~getChordVocalRange` filters MIDI chord note ranges, to that of each vocal register.
 
 <!-- Voice spacing -->
 
