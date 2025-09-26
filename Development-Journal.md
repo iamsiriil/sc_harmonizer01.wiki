@@ -1,6 +1,8 @@
 ### 2025-09-25
 * The issue with valid melodic intervals has been solved, and the fixtures for the unit-test to the function `~resolveMelodicIntervals` has been corrected to account for a greater number of exclusions.
 * Vocal registers were changed to those proposed in Schöenberg's *Theory of Harmony*, for the sake of consistency.
+* Additional implementation details were added to the page *Rule Implementation Guidelines*.
+* The issue with the export system, putting notes into score in the wrong octave was resolved. It affected notes such as *B#* or *Cb*, that cross the limits of octaves (*B#3* = *C4* and *Cb4* = *B3*).
 
 ---
 ### 2025-09-24
