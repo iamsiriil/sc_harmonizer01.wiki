@@ -35,6 +35,10 @@ Current vocal ranges being implemented according to Schöenberg's *Theory of Har
 
 ## Parallel octaves
 
+* Parallel octaves are forbidden (p.61).
+
+> This rule is flagged by `\enforceParallelOctaves`, and enforced with the function `~checkParallelOctaves`.
+
 ## Hidden octaves
 
 * Hidden octaves are permissible if they occur between two middle voices, or between the top and bottom voice (p.62).
@@ -43,6 +47,10 @@ Current vocal ranges being implemented according to Schöenberg's *Theory of Har
 > In its current form, the rule system does not check for hidden octaves.
 
 ## Parallel fifths
+
+* Parallel fifths are forbidden (p.61).
+
+> This rule is flagged by `\enforceParallelFifths`, and enforced with the function `~checkParallelFifths`.
 
 ## Hidden fifths
 
