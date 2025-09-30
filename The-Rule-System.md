@@ -26,4 +26,4 @@ The rule set, currently being implemented into code is:
 | First inversion | `\enforceFirstInversion` | Along with chord position, specifies that first inversion should be enforced | Implemented in `chordrules.scd/~checkChordPosition` |
 | Second inversion | `\enforceSecondInversion` | Along with chord position, specifies that second inversion should be enforced | Implemented in `chordrules.scd/~checkChordPosition` |
 
-The enforcement flags can be found in the dictionary `dicts.scd/~rules`.
+The enforcement flags can be found in the dictionary [`dicts.scd/~rules`](https://github.com/iamsiriil/sc_harmonizer01/blob/master/src/chordrules.scd).
