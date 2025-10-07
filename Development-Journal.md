@@ -1,3 +1,8 @@
+### 2025-10-02
+* Changes were made so that single chord progressions call `~getChords` directly, instead of `~backtrackProg`.
+* The program was set to output single chord progressions as an array containing all voices _[[bas, ten, alt, spn]]_.
+
+---
 ### 2025-09-25
 * The issue with valid melodic intervals has been solved, and the fixtures for the unit-test to the function `~resolveMelodicIntervals` has been corrected to account for a greater number of exclusions.
 * Vocal registers were changed to those proposed in Schöenberg's *Theory of Harmony*, for the sake of consistency.
