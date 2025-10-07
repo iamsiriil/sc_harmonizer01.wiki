@@ -1,6 +1,11 @@
+### 2025-10-07
+* The program now allows the user to choose a per-voice or per-chord output format. This is achieved by a new argument `out` which can take values `'voice'` or `'chord'`.
+* An additional argument was added `uni`, that takes a `boolean` value and determines if unisons are allowed or not.
+
+---
 ### 2025-10-02
 * Changes were made so that single chord progressions call `~getChords` directly, instead of `~backtrackProg`.
-* The program was set to output single chord progressions as an array containing all voices -- [_bas, ten, alt, spn_].
+* The program was set to output single chord progressions as an array containing all voices - [_bas, ten, alt, spn_].
 
 ---
 ### 2025-09-25
