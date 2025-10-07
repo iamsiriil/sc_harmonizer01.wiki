@@ -1,6 +1,6 @@
 ### 2025-10-02
 * Changes were made so that single chord progressions call `~getChords` directly, instead of `~backtrackProg`.
-* The program was set to output single chord progressions as an array containing all voices _\[\[bas, ten, alt, spn\]\]_.
+* The program was set to output single chord progressions as an array containing all voices _ [[bas, ten, alt, spn]] _.
 
 ---
 ### 2025-09-25
