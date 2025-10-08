@@ -1,3 +1,7 @@
+## Current Data Structures
+
+### Data Dictionary
+
 ```supercollider
 ~data = Dictionary[
 	\voice -> Dictionary[
