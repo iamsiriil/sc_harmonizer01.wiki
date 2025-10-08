@@ -1,30 +1,50 @@
 ```supercollider
 ~data = Dictionary[
 	\voice -> Dictionary[
-		\range -> Dictionary[                      // Vocal range per voice
+		\range -> Dictionary[                            // Vocal range per voice
 			\bas -> [40, 62],
 			\ten -> [48, 69],
 			\alt -> [55, 76],
 			\spn -> [60, 81]
 		],
-		\validIntervals -> Dictionary[         // Invalid melodic intervals per voice (within range)
+		\validIntervals -> Dictionary[                   // Invalid melodic intervals per voice (within range)
 			\bas -> [0, 1, 2, 3, 4, 5, 7, 12],
 			\ten -> [0, 1, 2, 3, 4, 5, 7],
 			\alt -> [0, 1, 2, 3, 4, 5, 7],
 			\spn -> [0, 1, 2, 3, 4, 5, 7]
 		],
-		\number -> 4,                            // Number of voices
-		\names  -> ['bas', 'ten', 'alt', 'spn']  // Voice names
+		\number -> 4,                                    // Number of voices
+		\names  -> ['bas', 'ten', 'alt', 'spn']          // Voice names
 	],
 
 	\state -> Dictionary[
-		\currChord       -> nil,
-		\nextChord       -> nil,
-		\validNotes      -> nil,
-		\nextValidChords -> nil,
-		\nextCipher      -> nil
+		\currChord       -> progState[\result][i - 1],  // Updated in ~getChords. [bas, ten, alt, spn]
+
+		\nextChord       -> Array.fill(4, {0}),         // Initialized in ~getChords
+	
+		\validNotes      -> Dictionary[                 // Initialized in ~getChordVocalRange
+			\bas -> [...],
+			\ten -> [...],
+			\alt -> [...],
+			\spn -> [...]
+		],
+		
+		\validNextChords -> Array.new(20),              // Initialized in ~getChords
+
+		\nextCipher      -> progState[\progression][i]  // Updated in ~backtrackProg
 	],
 
-	\chords -> nil
+	\chords -> Dictionary[                              // Initialized in ~getChordDegreeArrays
+
+		\CM -> Dictionary[
+			\notes  -> [0, 4, 7, ...].as(OrderedIdentitySet),
+			\degree -> ["Rt", "M3", "P5", ...]
+		],
+		\FM -> Dictionary[
+			\notes  -> [0, 5, 9, ...].as(OrderedIdentitySet),
+			\degree -> ["P5", "Rt", "M3", ...]
+		],
+		(...)
+	]
 ];
 ```
