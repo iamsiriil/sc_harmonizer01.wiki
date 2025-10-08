@@ -1,5 +1,7 @@
 ## Current Data Structures
 
+Data flow throughout the program.
+
 ### Data Dictionary
 
 ```supercollider
