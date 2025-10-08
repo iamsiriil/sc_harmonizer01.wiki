@@ -12,6 +12,6 @@
 * [The Range System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Range-System)
 * [The Rule System](https://github.com/iamsiriil/sc_harmonizer01/wiki/The-Rule-System)
 
-### Implementation details
+### Implementation Details
 
 * [Rule Implementation Guidelines](https://github.com/iamsiriil/sc_harmonizer01/wiki/Rule-Implementation-Guidelines)
