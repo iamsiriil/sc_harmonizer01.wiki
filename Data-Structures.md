@@ -52,3 +52,20 @@
 	]
 ];
 ```
+
+### ProgState Dictionary
+
+```supercollider
+~progState = Dictionary[
+	\progression     -> nil,
+	\durations       -> nil,
+	\ruleEnforcement -> nil,
+	\validChords     -> nil,
+	\direction       -> nil,
+	\result          -> nil, // Stores result from backtrack
+	\return          -> nil, // Stores version of progression to be returned
+	\dump            -> nil,
+	\output          -> nil,
+	\sustain         -> nil
+];
+```
