@@ -16,3 +16,4 @@
 
 * [Rule Implementation Guidelines](https://github.com/iamsiriil/sc_harmonizer01/wiki/Rule-Implementation-Guidelines)
 * [Data Structures](https://github.com/iamsiriil/sc_harmonizer01/wiki/Data-Structures)
+* [Dynamic Chord Library Integration](https://github.com/iamsiriil/sc_harmonizer01/wiki/Dynamic-Chord-Library-Integration)
