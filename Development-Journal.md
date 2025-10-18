@@ -1,3 +1,7 @@
+### 2028-10-18
+* Started working last week on a dynamic library for midi chord note ranges, to replace the current static library of triads. For the most part, the generative logic to get the ranges, note names and degrees, has been done. It's simply missing a mechanism to add extended notes (9ths, 11ths and 13ths). Next step before integrating into Harmonizer 01, will be the creating of a parser for chord symbols passed as input.
+
+---
 ### 2025-10-07
 * The program now allows the user to choose a per-voice or per-chord output format. This is achieved by a new argument `out` which can take values `'voice'` or `'chord'`.
 * An additional argument was added `uni`, that takes a `boolean` value and determines if unisons are allowed or not.
