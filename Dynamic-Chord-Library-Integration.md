@@ -3,7 +3,7 @@
 
 In `src/chordrules.scd`
 * `~checkChordPosition` will have to be modified to account for third invertions and extended notes as bass. Additional flags should be created to address this:
-* * \enforceThirdInversion
-* * \enforceNinthInBass (fourth inversion)
- * \enforceEleventhInBass (fifth inversion)
- * \enforceThirteenthInBass (sixth inversion)
+  * \enforceThirdInversion
+  * \enforceNinthInBass (fourth inversion)
+  * \enforceEleventhInBass (fifth inversion)
+  * \enforceThirteenthInBass (sixth inversion)
