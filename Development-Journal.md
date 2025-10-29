@@ -1,4 +1,12 @@
-### 2028-10-18
+### 2025-10-29
+* The new dynamic library was moved to the repository `sc_harmonizer02`. Since a lot of changes were needed to integrate the library into Harmonizer 01, I've decided to keep 01 as is, as reference, move on to the next iteration of the project and take the chance to implement a few design changes to the program.
+* The README file has been update.
+* The `\enforceCommonTones` flag, now defaults to false. The program still assigns common tones, without removing all other candidate notes, which diminishes its ability to solve chord progressions.
+* Assigning the parameters `out` to `'chord'`, with `sus` set to `true`, no longer triggers an error. Instead it prompts a warning and sets `sus` to `false` internally.
+* Issues consisting of enhancement ideas, from Harmonizer 01, will, most likely, be passed on and implemented in Harmonizer 02.
+
+---
+### 2025-10-18
 * Started working last week on a dynamic library for midi chord note ranges, to replace the current static library of triads. For the most part, the generative logic to get the ranges, note names and degrees, has been done. It's simply missing a mechanism to add extended notes (9ths, 11ths and 13ths). Next step before integrating into Harmonizer 01, will be the creating of a parser for chord symbols passed as input.
 * Began annotating the source files, from the development branch, in places where changes will be needed to integrate the new library.
  
