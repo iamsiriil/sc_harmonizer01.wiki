@@ -1,7 +1,7 @@
 ### 2025-10-29
 * The new dynamic library was moved to the repository `sc_harmonizer02`. Since a lot of changes were needed to integrate the library into Harmonizer 01, I've decided to keep 01 as is, as reference, move on to the next iteration of the project and take the chance to implement a few design changes to the program.
 * The README file has been update.
-* The `\enforceCommonTones` flag, now defaults to false. The program still assigns common tones, without removing all other candidate notes, which diminishes its ability to solve chord progressions.
+* The `\enforceCommonTones` flag, now defaults to false. The program still assigns common tones, without removing all other candidate notes, which can diminish its ability to solve chord progressions.
 * Assigning the parameters `out` to `'chord'`, with `sus` set to `true`, no longer triggers an error. Instead it prompts a warning and sets `sus` to `false` internally.
 * Issues consisting of enhancement ideas, from Harmonizer 01, will, most likely, be passed on and implemented in Harmonizer 02.
 
