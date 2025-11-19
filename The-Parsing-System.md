@@ -1,6 +1,3 @@
-> [!NOTE]  
-> Page under construction
-
 The parsing system breaks down the progression into meaningful atomized data so as to profile each chord with a set of rules. In its current form, the parsing system is very simple and does not account for tonality(-ies) of progression. That would require a more robust parser, to be developed at a later stage. Instead, what it does is to assume each chord, from the second one onward, to be a chord degree of the previous. So, given the progression *CM*, *FM*, *GM*, *CM*, *FM* is considered the fourth degree of *CM*, *GM* the second degree of *FM* and *CM* the fourth degree of *GM*. This system always counts upwards. It’s not at all a perfect system, or indeed ideal, but for the time being it will do.
 
 ### Step 1
