@@ -1,7 +1,3 @@
-> [!NOTE]  
-> Page under construction
-
-
 The range system handles chords and voice note ranges. This is achieved by first gathering all the necessary MIDI note ranges from the static library, that satisfy the requirements of any given progression, and then managing voice register ranges as the program traverses through the progression searching for a solution.
 In its current form, the process unfolds as follows:
 
