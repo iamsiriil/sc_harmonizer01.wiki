@@ -1,6 +1,3 @@
-> [!NOTE]  
-> Page under construction
-
 ## Voice crossing
 
 * Voice crossing should be avoided (p.40).
